@@ -1,0 +1,10 @@
+print('Введите число a')
+a = int(input())
+print('введите число b')
+b = int(input())
+if a < b:
+    print('Число a меньше числа b')
+if a == b:
+    print('Числа равны')
+if a > b:
+    print('Число b меньше числа a')
