@@ -1,0 +1,7 @@
+text = input('Запрос:')
+if 'Привет' in text:
+    print('Привет')
+    if 'погода' in text:
+        print('Сегодня солнечно')
+else:
+    print('Я вас не понял')
